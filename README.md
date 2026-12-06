@@ -119,7 +119,7 @@ Prerequisites:
 1. Clone
 
    ```bash
-   git clone https://github.com/your-org/ecommerce-app-2026.git
+   git clone [https://github.com/premasagarbontula/e-shopping-app]
    cd "Ecommerce App 2026"
    ```
 
